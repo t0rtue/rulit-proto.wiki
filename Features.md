@@ -1,6 +1,5 @@
-# 0.1.0 - Beast
 
-## Basic interface
+## Interface
 
 * editable rulebook with main parts
     + Material, Goal, Actions, Turn, Setup, Theme
