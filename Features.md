@@ -1,5 +1,5 @@
 
-## Interface
+# Interface
 
 * editable rulebook with main parts
     + Material, Goal, Actions, Turn, Setup, Theme
@@ -18,6 +18,9 @@
     + Editor mode
         - tokens list allowing Put action for each token on a tile 
 
+# Mecanisms
+
+Available concepts and mecanisms configurable in the rule book and usable in the game.
 
 ## Board
 
@@ -54,7 +57,9 @@
 
 * add phase
 * configure phase
-    - actions list allowed in the phase as many time player want
+    - allowed actions list
+    - restriction
+        + none : all actions as many time player wants
 
 # Theme
 
