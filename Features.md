@@ -3,7 +3,7 @@
 
 * editable rulebook with main parts
     + Material, Goal, Actions, Turn, Setup, Theme
-* playable game preview with main windows
+* playable game with main windows
     + Board
     + Turn management (display, next button, phase indicator)
     + Player
@@ -17,6 +17,10 @@
             * "select destination" when doing Move action
     + Editor mode
         - tokens list allowing Put action for each token on a tile 
+* game menu
+    + players management (add/remove, name)
+    + game goals reminder
+    + start game button
 
 # Mecanisms
 
@@ -35,6 +39,12 @@ Available concepts and mecanisms configurable in the rule book and usable in the
 * token edit
 * token properties edit
 
+# Goal
+
+* win and lose conditions
+    + owning : player has (exactly/more/less) a number of a specified property.
+    + alignement : a number of player's tokens are inline on the board 
+
 #  Actions
 
 * put
@@ -50,7 +60,8 @@ Available concepts and mecanisms configurable in the rule book and usable in the
         - selectable token type
         - dest position
             * neighbors tile|corner|border
-            * distance max (move area) : number | token property 
+            * distance max (move area) : number | token property
+            * direction : horizontal|vertical|diagonal
 * interact
 
 # Turn
