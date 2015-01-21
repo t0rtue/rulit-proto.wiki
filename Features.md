@@ -15,8 +15,8 @@
         - message box
             * "impossible action for selected token"
             * "select destination" when doing Move action
-    + Editor mode
-        - tokens list allowing Put action for each token on a tile 
+    + ~~Editor mode~~
+        - ~~tokens list allowing Put action for each token on a tile~~
 * game menu
     + players management (add/remove, name)
     + game goals reminder
